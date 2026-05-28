@@ -1,0 +1,10 @@
+body{
+    margin : auto;
+    text-align: center;
+}
+div{
+    height:100px;
+    width: 80%;
+    border:1px solid red;
+    margin: auto
+    }

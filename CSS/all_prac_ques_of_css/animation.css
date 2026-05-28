@@ -1,0 +1,68 @@
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: lightpink;
+
+    /* animation-name: fontanimation, coloranimate, widthanimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; */
+
+    /* animation: fontanimation 2s ease-in 0s infinite alternate;
+    animation: coloranimate 2s ease-in 0s infinite alternate;
+    animation: widthanimate 2s ease-in 0s infinite alternate; */
+    /* animation: fontanimation 2s ease-in 0s infinite alternate, coloranimate 2s ease-in 0s infinite alternate, widthanimate 2s ease-in 0s infinite alternate; */
+
+    /* animation-name: coloranimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal; */
+
+    /* animation-name: widthanimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal; */
+    animation: colanimate 2s ease-in-out 0s infinite normal;
+}
+
+
+@keyframes fontanimation{
+    from{
+        font-size: 10px;
+        background-color: rgb(255, 180, 123);
+
+    }
+    to{
+        font-size: 30px;
+         background-color: rgb(228, 168, 238);
+         border-radius: 35px;
+    }
+}
+@keyframes colanimate{
+    0%{
+        background-color: rgb(255, 180, 123);
+    }
+    30%{
+        background-color: rgb(83, 233, 133);
+    }
+    70%{
+        background-color: rgb(138, 133, 236);
+    }
+    100%{
+        background-color: rgb(228, 168, 238);
+    }
+}
+@keyframes widthanimate{
+    from{
+        width: 100px;
+    }
+    to{
+        width: 100%;
+    }
+}

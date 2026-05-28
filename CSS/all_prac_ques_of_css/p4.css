@@ -1,0 +1,27 @@
+.card{
+    height: 450px;
+    width: 300px;
+    border: 7px solid rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    margin: 20px;
+    border-radius: 25px;
+    box-shadow: 0px 3px 8px black;
+    transition: 1.5s;
+}
+img{
+    width: 100%;
+    border-radius: 20.9px 25px 25px 25px;
+
+}
+.dec{
+    padding: 28px ;
+}
+.card:hover{
+    box-shadow: 20px 6px 30px rgb(205, 247, 122);
+}
+#one:hover{
+    box-shadow: 2px 8x 16px rgb(84, 229, 231);
+}
+#two:hover{
+    box-shadow: 2px 8x 16px rgb(223, 117, 235);
+}

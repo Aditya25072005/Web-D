@@ -1,0 +1,39 @@
+.grid {
+    border: 16px solid#f5e9e9;
+    border-top: 16px solid goldenrod;
+    background-color: black;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    animation: spin 2s linear 5s;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.load{
+    background-color: magenta;
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 20px solid black;
+    border-top: 20px solid cyan;
+    animation: spin 1s ease-in 2s infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,31 @@
+*{
+    background-color: wheat;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+p{
+    color: #964B00;
+    text-align: center;
+    line-height: 30px
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+h3{
+    text-align: center;
+}
+h4{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color:rgb(141, 181, 81)
+}
+button{
+    background-color: rgb(255, 255, 255);
+    color: blueviolet
+}
+textarea{
+    color: rgb(198, 25, 25)
+}
